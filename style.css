@@ -1,0 +1,120 @@
+* {
+  margin: 0;
+  padding: 0;
+  scroll-behavior: smooth;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+.card {
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+.seasoncard {
+  background: #ffffff;
+  width: 265px;
+  border-radius: 20px;
+  padding: 14px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.06);
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+}
+
+.seasoncard:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.12);
+}
+.summer,
+.winter,
+.autumn,
+.spring {
+  position: relative;
+  width: 100%;
+  height: 180px;
+  border-radius: 15px;
+  overflow: hidden;
+}
+.summer img,
+.winter img,
+.autumn img,
+.spring img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.badge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: rgba(255, 255, 255, 0.9);
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+  color: #333;
+}
+
+.content {
+  padding-top: 14px;
+}
+
+.content h3 {
+  font-size: 18px;
+  margin-bottom: 6px;
+  color: #222;
+}
+
+.content p {
+  font-size: 13px;
+  color: #666;
+  line-height: 1.5;
+  margin-bottom: 14px;
+}
+
+.card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 10px;
+  border-top: 1px solid #f0f0f0;
+}
+
+.temp {
+  font-size: 12px;
+  font-weight: bold;
+  color: #555;
+}
+
+.btn {
+  background-color: #f0932b;
+  color: white;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 12px;
+  font-size: 12px;
+  cursor: pointer;
+}
+.summer-card .card-footer {
+  background-color: #FFF9C4;
+}
+.winter-card .btn {
+  background-color: #1e88e5;
+}
+.winter-card .card-footer {
+  background-color: #f0f8ff;
+}
+.autumn-card .card-footer {
+  background-color:#FFF3E0;
+}
+.autumn-card .btn {
+  background-color: #d84315;
+}
+.spring-card .card-footer {
+  background-color: #fff5f8;
+}
+.spring-card .btn {
+  background-color: #ec407a;
+}

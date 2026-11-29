@@ -1,0 +1,1 @@
+// let weather = prompt("Choose a weather :  \n 1) Summer \n 2) Winter \n 3) Autumn \n 4) Spring \n \n type season name . ") .toLowerCase();
